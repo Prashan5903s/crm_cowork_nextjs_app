@@ -363,14 +363,11 @@ const VerticalMenu = ({ dictionary, scrollMenu }) => {
             Visitor
           </MenuItem>
 
-          {/* {permissArray?.isCompany && (
+          {permissArray?.isCompany && (
             <SubMenu label={'Report'} icon={<i className='tabler-graph' />}>
-              <MenuItem href={`/${locale}/apps/report/payment-report`}>{'Payment report'}</MenuItem>
-              <MenuItem href={`/${locale}/apps/report/financial-report`}>{'Financial report'}</MenuItem>
-              <MenuItem href={`/${locale}/apps/report/complain-report`}>{'Complain report'}</MenuItem>
-              <MenuItem href={`/${locale}/apps/report/sla-report`}>{'SLA report'}</MenuItem>
+              <MenuItem href={`/${locale}/apps/report/lead-report`}>{'Lead report'}</MenuItem>
             </SubMenu>
-          )} */}
+          )}
 
           {permissArray?.isCompany && (
             <SubMenu label={'Settings'} icon={<i className='tabler-settings' />}>
